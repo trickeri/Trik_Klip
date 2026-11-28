@@ -1,91 +1,807 @@
 {
-  "C:\\Programming\\StreamClipper\\clip_finder.py": 1776804625.2559285,
-  "C:\\Programming\\StreamClipper\\gui.py": 1774860969.859612,
-  "C:\\Programming\\StreamClipper\\licensing.py": 1774849132.7060027,
-  "C:\\Programming\\StreamClipper\\providers.py": 1774856913.452797,
-  "C:\\Programming\\StreamClipper\\StreamClipper.jsx": 1774150181.1907718,
-  "C:\\Programming\\StreamClipper\\svelte.config.js": 1775297436.6206164,
-  "C:\\Programming\\StreamClipper\\vite.config.ts": 1775289266.1413424,
-  "C:\\Programming\\StreamClipper\\crates\\trik-klip-core\\src\\cancel.rs": 1776753868.1095796,
-  "C:\\Programming\\StreamClipper\\crates\\trik-klip-core\\src\\chunking.rs": 1775289791.8714986,
-  "C:\\Programming\\StreamClipper\\crates\\trik-klip-core\\src\\clip_scoring.rs": 1776813471.5114932,
-  "C:\\Programming\\StreamClipper\\crates\\trik-klip-core\\src\\ffmpeg.rs": 1776945091.562619,
-  "C:\\Programming\\StreamClipper\\crates\\trik-klip-core\\src\\lib.rs": 1776856436.3043015,
-  "C:\\Programming\\StreamClipper\\crates\\trik-klip-core\\src\\licensing.rs": 1775289976.0911489,
-  "C:\\Programming\\StreamClipper\\crates\\trik-klip-core\\src\\models.rs": 1776856444.4387813,
-  "C:\\Programming\\StreamClipper\\crates\\trik-klip-core\\src\\prompts.rs": 1777023828.1841633,
-  "C:\\Programming\\StreamClipper\\crates\\trik-klip-core\\src\\spike_detection.rs": 1775289847.029796,
-  "C:\\Programming\\StreamClipper\\crates\\trik-klip-core\\src\\visuals.rs": 1776829958.702692,
-  "C:\\Programming\\StreamClipper\\crates\\trik-klip-core\\src\\whisper.rs": 1776987253.0375874,
-  "C:\\Programming\\StreamClipper\\crates\\trik-klip-core\\src\\whisper_models.rs": 1776856673.6599088,
-  "C:\\Programming\\StreamClipper\\crates\\trik-klip-core\\src\\db\\mod.rs": 1775290002.9571924,
-  "C:\\Programming\\StreamClipper\\crates\\trik-klip-core\\src\\db\\models.rs": 1775289976.143729,
-  "C:\\Programming\\StreamClipper\\crates\\trik-klip-core\\src\\llm\\anthropic.rs": 1775289856.898481,
-  "C:\\Programming\\StreamClipper\\crates\\trik-klip-core\\src\\llm\\claude_cli.rs": 1776948117.7005284,
-  "C:\\Programming\\StreamClipper\\crates\\trik-klip-core\\src\\llm\\gemini.rs": 1775289873.4050741,
-  "C:\\Programming\\StreamClipper\\crates\\trik-klip-core\\src\\llm\\mod.rs": 1775289845.458832,
-  "C:\\Programming\\StreamClipper\\crates\\trik-klip-core\\src\\llm\\openai_compat.rs": 1775289867.3666687,
-  "C:\\Programming\\StreamClipper\\crates\\trik-klip-core\\src\\llm\\provider.rs": 1775289849.1302474,
-  "C:\\Programming\\StreamClipper\\crates\\trik-klip-core\\src\\llm\\provider_registry.rs": 1776754101.8255112,
-  "C:\\Programming\\StreamClipper\\gui_qt\\app.py": 1774936425.077165,
-  "C:\\Programming\\StreamClipper\\gui_qt\\license_dialog.py": 1774869664.140911,
-  "C:\\Programming\\StreamClipper\\gui_qt\\main_window.py": 1774952861.8172674,
-  "C:\\Programming\\StreamClipper\\gui_qt\\signals.py": 1774869383.8518553,
-  "C:\\Programming\\StreamClipper\\gui_qt\\theme.py": 1774937641.9309435,
-  "C:\\Programming\\StreamClipper\\gui_qt\\workers.py": 1776809123.1101754,
-  "C:\\Programming\\StreamClipper\\gui_qt\\__init__.py": 1774869339.350106,
-  "C:\\Programming\\StreamClipper\\gui_qt\\tabs\\about_tab.py": 1774869553.2473917,
-  "C:\\Programming\\StreamClipper\\gui_qt\\tabs\\extract_tab.py": 1776804599.6170194,
-  "C:\\Programming\\StreamClipper\\gui_qt\\tabs\\settings_tab.py": 1774869595.9046311,
-  "C:\\Programming\\StreamClipper\\gui_qt\\tabs\\slice_tab.py": 1774869538.782633,
-  "C:\\Programming\\StreamClipper\\gui_qt\\tabs\\transcribe_tab.py": 1776805302.762612,
-  "C:\\Programming\\StreamClipper\\gui_qt\\tabs\\__init__.py": 1774869340.2104747,
-  "C:\\Programming\\StreamClipper\\gui_qt\\widgets\\clip_section.py": 1774869459.799845,
-  "C:\\Programming\\StreamClipper\\gui_qt\\widgets\\drop_zone.py": 1774869435.2949903,
-  "C:\\Programming\\StreamClipper\\gui_qt\\widgets\\log_panel.py": 1774869399.5723624,
-  "C:\\Programming\\StreamClipper\\gui_qt\\widgets\\progress_panel.py": 1774869416.79496,
-  "C:\\Programming\\StreamClipper\\gui_qt\\widgets\\__init__.py": 1774869339.8660493,
-  "C:\\Programming\\StreamClipper\\scripts\\sign.ps1": 1775289474.5282936,
-  "C:\\Programming\\StreamClipper\\src\\App.svelte": 1776810878.0701075,
-  "C:\\Programming\\StreamClipper\\src\\main.ts": 1775293447.6362202,
-  "C:\\Programming\\StreamClipper\\src\\components\\ClipCard.svelte": 1775290848.690398,
-  "C:\\Programming\\StreamClipper\\src\\components\\DropZone.svelte": 1776852360.3484857,
-  "C:\\Programming\\StreamClipper\\src\\components\\LicenseGate.svelte": 1775380165.592675,
-  "C:\\Programming\\StreamClipper\\src\\components\\LogPanel.svelte": 1775290831.1414292,
-  "C:\\Programming\\StreamClipper\\src\\components\\ProgressBar.svelte": 1776755743.446672,
-  "C:\\Programming\\StreamClipper\\src\\lib\\api.ts": 1777016066.2464888,
-  "C:\\Programming\\StreamClipper\\src\\lib\\sse.ts": 1777016086.1476336,
-  "C:\\Programming\\StreamClipper\\src\\lib\\stores.ts": 1776925187.067109,
-  "C:\\Programming\\StreamClipper\\src\\lib\\theme.ts": 1775289302.1226823,
-  "C:\\Programming\\StreamClipper\\src\\lib\\types.ts": 1776752645.9209878,
-  "C:\\Programming\\StreamClipper\\src\\tabs\\About.svelte": 1776830674.7418993,
-  "C:\\Programming\\StreamClipper\\src\\tabs\\Extract.svelte": 1776994985.15995,
-  "C:\\Programming\\StreamClipper\\src\\tabs\\Settings.svelte": 1777055246.5641072,
-  "C:\\Programming\\StreamClipper\\src\\tabs\\Slice.svelte": 1776910715.4992561,
-  "C:\\Programming\\StreamClipper\\src\\tabs\\Transcribe.svelte": 1776938876.9315715,
-  "C:\\Programming\\StreamClipper\\src-tauri\\build.rs": 1775289182.628768,
-  "C:\\Programming\\StreamClipper\\src-tauri\\src\\lib.rs": 1777016057.2384467,
-  "C:\\Programming\\StreamClipper\\src-tauri\\src\\main.rs": 1775289184.1585095,
-  "C:\\Programming\\StreamClipper\\src-tauri\\src\\bin\\cli.rs": 1776987296.9752622,
-  "C:\\Programming\\StreamClipper\\src-tauri\\src\\server\\config.rs": 1776856463.1330602,
-  "C:\\Programming\\StreamClipper\\src-tauri\\src\\server\\error.rs": 1775289226.9379299,
-  "C:\\Programming\\StreamClipper\\src-tauri\\src\\server\\mod.rs": 1776833532.6342814,
-  "C:\\Programming\\StreamClipper\\src-tauri\\src\\server\\pipeline.rs": 1777023498.3103127,
-  "C:\\Programming\\StreamClipper\\src-tauri\\src\\server\\premiere.rs": 1776840965.7861755,
-  "C:\\Programming\\StreamClipper\\src-tauri\\src\\server\\routes\\mod.rs": 1776994922.1642358,
-  "C:\\Programming\\StreamClipper\\tests\\test_clip_finder.py": 1774484178.9468186,
-  "C:\\Programming\\StreamClipper\\tests\\test_gui_helpers.py": 1774484182.4930134,
-  "C:\\Programming\\StreamClipper\\tests\\test_image_reencoding.py": 1774484222.7826133,
-  "C:\\Programming\\StreamClipper\\tests\\__init__.py": 1774483869.0951579,
-  "C:\\Programming\\StreamClipper\\BUILD.md": 1774667918.0977502,
-  "C:\\Programming\\StreamClipper\\CHANGELOG.md": 1774860977.9964008,
-  "C:\\Programming\\StreamClipper\\CLAUDE.md": 1774763930.0389836,
-  "C:\\Programming\\StreamClipper\\index.html": 1775297552.133872,
-  "C:\\Programming\\StreamClipper\\README.md": 1774753380.3001008,
-  "C:\\Programming\\StreamClipper\\RELEASE.md": 1775691347.6744232,
-  "C:\\Programming\\StreamClipper\\RELEASE_README.md": 1774753434.747655,
-  "C:\\Programming\\StreamClipper\\requirements.txt": 1774907935.2360163,
-  "C:\\Programming\\StreamClipper\\assets\\about_profile.png": 1774691897.3634367,
-  "C:\\Programming\\StreamClipper\\public\\about_profile.png": 1775385139.1809711,
-  "C:\\Programming\\StreamClipper\\src\\assets\\about_profile.png": 1775386428.6954174
+  ".claude/settings.json": {
+    "mtime": 1783763980.2280476,
+    "ast_hash": "f60b443b40886c90d7d1ad667f2a3fb2",
+    "semantic_hash": ""
+  },
+  ".claude/settings.local.json": {
+    "mtime": 1781093488.2856953,
+    "ast_hash": "978850e866303d6415d0fedf7b563035",
+    "semantic_hash": ""
+  },
+  ".codex/hooks.json": {
+    "mtime": 1783763980.22815,
+    "ast_hash": "2c7359342e14f693fbc04eaf77471b93",
+    "semantic_hash": ""
+  },
+  "StreamClipper.jsx": {
+    "mtime": 1781093488.2864895,
+    "ast_hash": "fcf3b21b3b4d7683fb617a450acf5a1b",
+    "semantic_hash": ""
+  },
+  "crates/trik-klip-core/src/cancel.rs": {
+    "mtime": 1781093488.2878072,
+    "ast_hash": "096db0d740ba3bbf3a3372a08e070e6c",
+    "semantic_hash": ""
+  },
+  "crates/trik-klip-core/src/chunking.rs": {
+    "mtime": 1781093488.2878454,
+    "ast_hash": "9969115b45883ff4361c88a35c7ab23d",
+    "semantic_hash": ""
+  },
+  "crates/trik-klip-core/src/clip_scoring.rs": {
+    "mtime": 1781093488.2878454,
+    "ast_hash": "cfcd6fa5cc202928c56a6e3f206ef816",
+    "semantic_hash": ""
+  },
+  "crates/trik-klip-core/src/db/mod.rs": {
+    "mtime": 1781093488.2879138,
+    "ast_hash": "46d71dbbea9ca7ce3221283d2c872b06",
+    "semantic_hash": ""
+  },
+  "crates/trik-klip-core/src/db/models.rs": {
+    "mtime": 1781093488.287956,
+    "ast_hash": "c443c6698a71df9789106515a5a5fd80",
+    "semantic_hash": ""
+  },
+  "crates/trik-klip-core/src/ffmpeg.rs": {
+    "mtime": 1781093488.287956,
+    "ast_hash": "c5db6982f38c7e255514c7ffcfc66679",
+    "semantic_hash": ""
+  },
+  "crates/trik-klip-core/src/lib.rs": {
+    "mtime": 1781093488.2880325,
+    "ast_hash": "002ca88321f574577495416ba5b8c8de",
+    "semantic_hash": ""
+  },
+  "crates/trik-klip-core/src/licensing.rs": {
+    "mtime": 1781093488.2880538,
+    "ast_hash": "775502ec97f224b793e71fa1190d929c",
+    "semantic_hash": ""
+  },
+  "crates/trik-klip-core/src/llm/anthropic.rs": {
+    "mtime": 1781093488.2880874,
+    "ast_hash": "d4139a87448277f803fe93552261612f",
+    "semantic_hash": ""
+  },
+  "crates/trik-klip-core/src/llm/claude_cli.rs": {
+    "mtime": 1781503089.1483655,
+    "ast_hash": "a05a8593e9d75d6634149af224c5ea0a",
+    "semantic_hash": ""
+  },
+  "crates/trik-klip-core/src/llm/codex_cli.rs": {
+    "mtime": 1781503112.066661,
+    "ast_hash": "590971d5ea6cfc2e946939e9ee29ef09",
+    "semantic_hash": ""
+  },
+  "crates/trik-klip-core/src/llm/gemini.rs": {
+    "mtime": 1781093488.2882264,
+    "ast_hash": "50efeafcceb7a47885f948f8597470c6",
+    "semantic_hash": ""
+  },
+  "crates/trik-klip-core/src/llm/mod.rs": {
+    "mtime": 1781093488.2882264,
+    "ast_hash": "ce168c243e9614e445f6a455732d86de",
+    "semantic_hash": ""
+  },
+  "crates/trik-klip-core/src/llm/openai_compat.rs": {
+    "mtime": 1781093488.2882779,
+    "ast_hash": "ae9dece9aaeed5ee33e9789676f0181b",
+    "semantic_hash": ""
+  },
+  "crates/trik-klip-core/src/llm/provider.rs": {
+    "mtime": 1781093488.2882955,
+    "ast_hash": "9a5bc4c4ea6a66165220ec52b5cf1358",
+    "semantic_hash": ""
+  },
+  "crates/trik-klip-core/src/llm/provider_registry.rs": {
+    "mtime": 1781093488.2882955,
+    "ast_hash": "5f1717fe81517f39b72d99e23a91aacf",
+    "semantic_hash": ""
+  },
+  "crates/trik-klip-core/src/models.rs": {
+    "mtime": 1781093488.2882955,
+    "ast_hash": "4e4f2adc7d7da0bd4dd760fabdca6540",
+    "semantic_hash": ""
+  },
+  "crates/trik-klip-core/src/prompts.rs": {
+    "mtime": 1781093488.2883828,
+    "ast_hash": "9091d2ad2eb6ab4008264c38a4b71d89",
+    "semantic_hash": ""
+  },
+  "crates/trik-klip-core/src/spike_detection.rs": {
+    "mtime": 1781093488.2884333,
+    "ast_hash": "f5c67d90e2dc010049bc6aa488e0be53",
+    "semantic_hash": ""
+  },
+  "crates/trik-klip-core/src/visuals.rs": {
+    "mtime": 1781093488.2884724,
+    "ast_hash": "6d7140aaa8dc522ae94acd5c3625db42",
+    "semantic_hash": ""
+  },
+  "crates/trik-klip-core/src/whisper.rs": {
+    "mtime": 1781093488.2884724,
+    "ast_hash": "e9e9ff0093c61fbab72ec04a96eef6ab",
+    "semantic_hash": ""
+  },
+  "crates/trik-klip-core/src/whisper_models.rs": {
+    "mtime": 1781093488.2885559,
+    "ast_hash": "2cb7181b7babdc2a77f1f0e746090b76",
+    "semantic_hash": ""
+  },
+  "package.json": {
+    "mtime": 1781093488.2948177,
+    "ast_hash": "3065adc543c4ed716298350423766d81",
+    "semantic_hash": ""
+  },
+  "scripts/sign.ps1": {
+    "mtime": 1781093488.2948177,
+    "ast_hash": "ef9d789d521e274652ecb43c92ab786e",
+    "semantic_hash": ""
+  },
+  "scripts/update_metrics.sh": {
+    "mtime": 1781093488.2948742,
+    "ast_hash": "b51e1373ce3a04c8013894a2c534f672",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/native-stop-state.json": {
+    "mtime": 1781517884.6339142,
+    "ast_hash": "6c98faeb4a3164af106ef0300d452372",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/session.json": {
+    "mtime": 1781517881.8669016,
+    "ast_hash": "4c537dfd1b8f5574fcd2a783b02a8216",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca05-b5f9-7662-a989-a0e1e4033eed/prompt-routing-state.json": {
+    "mtime": 1781505834.225928,
+    "ast_hash": "6123c7fbd1909bc275ce1af48b666c12",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca05-b8c0-74a3-819b-c09800ea15c4/prompt-routing-state.json": {
+    "mtime": 1781505835.0519295,
+    "ast_hash": "107045c89da7e9004e6b7b1a11c08307",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca05-ec0b-7930-a1eb-c5aebb737b29/skill-active-state.json": {
+    "mtime": 1781505848.048949,
+    "ast_hash": "28fba937e78c2b37d6ded77381c229a4",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca06-0a61-7ae2-90a8-0a99a573a499/prompt-routing-state.json": {
+    "mtime": 1781505855.8879611,
+    "ast_hash": "99ce39e4dd4769a7fd2c092e24675b14",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca06-4021-7c03-9a60-f7a242f65939/ralph-state.json": {
+    "mtime": 1781505869.547983,
+    "ast_hash": "6f11246cf4d81e300ea2e703b6c58b9a",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca06-4021-7c03-9a60-f7a242f65939/skill-active-state.json": {
+    "mtime": 1781505869.549841,
+    "ast_hash": "305c67b9dae9c5f731ea43ccdcd7a570",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca06-4363-7e22-aebd-0d0273c901ef/ralph-state.json": {
+    "mtime": 1781505870.4139845,
+    "ast_hash": "f40634a03303cf3342c2bc5fc41c7e20",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca06-4363-7e22-aebd-0d0273c901ef/skill-active-state.json": {
+    "mtime": 1781505870.4156241,
+    "ast_hash": "77c719ad0502bf9fe86c61a7bb8c2c3d",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca0a-d774-7af0-8ce6-ad8570fc728b/prompt-routing-state.json": {
+    "mtime": 1781506170.5726242,
+    "ast_hash": "385854a40e1957d024c3fbe4fdb4d992",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca0a-f5d8-7aa3-a326-e13f41e4a199/prompt-routing-state.json": {
+    "mtime": 1781506178.3076441,
+    "ast_hash": "1738b70e0c43a12e4a3bcdf7f4a7277b",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca20-5a71-76f3-a3c3-1035e19bf147/prompt-routing-state.json": {
+    "mtime": 1781507580.8123848,
+    "ast_hash": "0bfe855b35fafa32017eca2e73aeed34",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca20-d671-76d2-974b-5dac4f85d6d6/prompt-routing-state.json": {
+    "mtime": 1781507612.0495815,
+    "ast_hash": "94b791f86b375ce63c824db9fb286208",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca20-e7bb-7d03-81bb-76fce6563e26/prompt-routing-state.json": {
+    "mtime": 1781507616.444609,
+    "ast_hash": "f916cba51e6685e21c1625d921cdfafd",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca20-f9a0-7323-9dee-9bdc254e49a4/prompt-routing-state.json": {
+    "mtime": 1781507621.1606383,
+    "ast_hash": "ae8d6699cd76d2f92e795c4c5775e1ce",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca21-1cf3-78e0-bdc7-1d072e9f7636/prompt-routing-state.json": {
+    "mtime": 1781507630.1066942,
+    "ast_hash": "2e3b5032ee4851f3788a69c3dc8b610a",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca21-20df-7162-af1d-32570ba51276/prompt-routing-state.json": {
+    "mtime": 1781507631.1777008,
+    "ast_hash": "8581a87f1c03dc3d8384432af57bcfe0",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca21-256f-7503-b6c7-cb6e13d47051/prompt-routing-state.json": {
+    "mtime": 1781507632.6947103,
+    "ast_hash": "2bd6fb42ed8cdbb3bdd9e85828d4a636",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca21-5f62-7c01-82c6-eb2ca1a48b7b/prompt-routing-state.json": {
+    "mtime": 1781507647.1227996,
+    "ast_hash": "a996d9da1f1bac90ad8c25d2a31002b0",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca21-91e5-7481-a131-15282cfcf972/prompt-routing-state.json": {
+    "mtime": 1781507660.1348798,
+    "ast_hash": "dd6836292b60662d793999f6fb7db77e",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca21-9760-7320-861b-d1056ef1d988/prompt-routing-state.json": {
+    "mtime": 1781507661.7608898,
+    "ast_hash": "293d12cdd02bf0d214f2c20e2f6a1780",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca21-ae4a-79b3-ad39-7d151707f102/prompt-routing-state.json": {
+    "mtime": 1781507669.3719366,
+    "ast_hash": "0236d84b7b3381c041e511c3d6bab62c",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca21-b04f-7380-87db-5e69914ded80/prompt-routing-state.json": {
+    "mtime": 1781507667.8409271,
+    "ast_hash": "ef08f728709b3c4252f369cbe77bccda",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca21-d616-7231-abb8-26ee1e823411/prompt-routing-state.json": {
+    "mtime": 1781507677.8259885,
+    "ast_hash": "2485498ed76f59a3413e716b4ab8943a",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca21-df67-7752-8008-d93c68d584a2/prompt-routing-state.json": {
+    "mtime": 1781507680.0080018,
+    "ast_hash": "1daf77a3cf37e54592be5ebb7ccc3059",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca21-f8f6-79b1-8aeb-afe66e503cf9/prompt-routing-state.json": {
+    "mtime": 1781507686.5070415,
+    "ast_hash": "11ccefc8b2476f6269263a639094a7ff",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca22-0d51-7060-9dfa-f37402d1f4e8/prompt-routing-state.json": {
+    "mtime": 1781507691.5940726,
+    "ast_hash": "4f0e28e4c5d92b5c9cfee0a50daf69d6",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca22-9d94-7410-b449-1f3a806aeae6/prompt-routing-state.json": {
+    "mtime": 1781507728.5772965,
+    "ast_hash": "8c7c07f6ee46713072af1a271f9276d3",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca22-a895-7ff2-8ee2-943e17d37488/prompt-routing-state.json": {
+    "mtime": 1781507732.0963178,
+    "ast_hash": "16f26e28bdddf957fa4d9810bfe3d682",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca22-e497-7ef3-885e-0747bba52e12/prompt-routing-state.json": {
+    "mtime": 1781507746.7734058,
+    "ast_hash": "8f95ec6727ed59afc695ee03734e2a76",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca22-ed90-7873-b341-5666baf739a1/prompt-routing-state.json": {
+    "mtime": 1781507749.0534194,
+    "ast_hash": "32caffcb9b12f6a4235ff12e2779c2a7",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca22-f3cf-7901-9147-0071bb98b7bb/prompt-routing-state.json": {
+    "mtime": 1781507750.7104294,
+    "ast_hash": "f1ecf36441e6a31b988e8ec4d99a6e0c",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca22-f8ee-7861-bfb7-a8e5c4c8bb0d/prompt-routing-state.json": {
+    "mtime": 1781507752.3074389,
+    "ast_hash": "b7b79112460a6a00cfb7e3111bd5ddff",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca23-1a25-7231-b707-b39fa02f4d71/skill-active-state.json": {
+    "mtime": 1781507760.4384875,
+    "ast_hash": "b0d10b8e40a2ee574de6d9a380b909b8",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca23-2689-7d62-a612-3b8306081b25/prompt-routing-state.json": {
+    "mtime": 1781507763.879508,
+    "ast_hash": "27d559975abaad06ce74db69b2bd4ca7",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca23-41af-7143-bb5e-24cb0c3509a6/prompt-routing-state.json": {
+    "mtime": 1781507770.8775496,
+    "ast_hash": "1b3b7a45de7bf6de491192cabe710cfb",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca23-517e-70c2-978e-2e0a0a689767/prompt-routing-state.json": {
+    "mtime": 1781507774.6045718,
+    "ast_hash": "3ec488391ae9dccfd6e1c23ad4e92ae7",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca23-6a04-7b92-869e-2da97b266b7f/prompt-routing-state.json": {
+    "mtime": 1781507781.00661,
+    "ast_hash": "de294832d5e6c2f3746a0bc04d83dcfd",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca23-7580-71f3-aedc-b60cb933441b/prompt-routing-state.json": {
+    "mtime": 1781507783.875627,
+    "ast_hash": "5b71fe5b921a583de4b256b9fec4aa63",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca23-8b21-7af1-992f-a95e130c8a35/prompt-routing-state.json": {
+    "mtime": 1781507791.3976715,
+    "ast_hash": "f5ffd9f293c58a3374043f807162ce32",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca23-97da-7a10-bd16-6a670285e3fc/prompt-routing-state.json": {
+    "mtime": 1781507792.7106793,
+    "ast_hash": "61e6dcc83708ad5a78faa2f9a65a0708",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca23-b4e4-7602-9e8c-76dd7e4d5111/prompt-routing-state.json": {
+    "mtime": 1781507800.0757227,
+    "ast_hash": "cec1cc3e2d574127ae2e48f6c26d4708",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca23-b78c-7942-b668-68e92bd21cb5/prompt-routing-state.json": {
+    "mtime": 1781507800.974728,
+    "ast_hash": "5dee307d60acbd2a807354d3249ebe2c",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca23-badb-78a0-936f-d3709cbd72c4/prompt-routing-state.json": {
+    "mtime": 1781507801.7187324,
+    "ast_hash": "d75bd034bba4b891106fe5aa99ab7137",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca23-d4c3-7e20-90f0-18c3437c5b8d/prompt-routing-state.json": {
+    "mtime": 1781507808.241771,
+    "ast_hash": "56cdaac2b3ce5896894c6574faf2ba42",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca23-f12d-72f1-ad7d-a84075cbe618/prompt-routing-state.json": {
+    "mtime": 1781507815.6088142,
+    "ast_hash": "f125565ac4d23d531de7ea410ee85a44",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca23-fd0d-73b0-8624-30b8ff144682/prompt-routing-state.json": {
+    "mtime": 1781507818.7558327,
+    "ast_hash": "248f3099416499acacd6e95f7fba711e",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca24-05b8-7192-865a-602db4c0b8e3/prompt-routing-state.json": {
+    "mtime": 1781507820.9488456,
+    "ast_hash": "b1eb5c5718ab4ffd3cb834498b1ee990",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca24-24ae-7c90-95cb-b5d5de5ba83f/prompt-routing-state.json": {
+    "mtime": 1781507828.7888916,
+    "ast_hash": "15d4703305ab7015b93044061addfb2d",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca24-2dde-7c72-aedb-2d35fd515d56/prompt-routing-state.json": {
+    "mtime": 1781507831.3569067,
+    "ast_hash": "312e87b881b72271376ddfd2c3cff2a6",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca24-3f83-7a93-900a-dc6cd9ebcba4/prompt-routing-state.json": {
+    "mtime": 1781507835.7369323,
+    "ast_hash": "12968f918f6d616d632ca807e593c310",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca47-4113-7a13-9b9c-19ff4d917ee0/prompt-routing-state.json": {
+    "mtime": 1781510129.6145318,
+    "ast_hash": "66306dc839bd718bc476f64d3cca361f",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca47-5e76-7272-b9fb-f9c5cad31f09/prompt-routing-state.json": {
+    "mtime": 1781510137.2595737,
+    "ast_hash": "e04b6f8f56e3b302d7c33b2a1dbf2557",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca47-6b54-7ae2-9830-f6946fd8a744/prompt-routing-state.json": {
+    "mtime": 1781510140.411591,
+    "ast_hash": "30c0d79cf320ec8078c27e9b4a2503a7",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca47-942b-7ed3-bbd8-00f9a94a511f/prompt-routing-state.json": {
+    "mtime": 1781510150.945649,
+    "ast_hash": "40cd8eeb549b24bbfd270f0901a3cda7",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca47-b009-7a03-935c-bc85bfb9bc14/prompt-routing-state.json": {
+    "mtime": 1781510158.0136876,
+    "ast_hash": "4df059744d41de520f468b66c27b8c54",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca47-cf5b-7501-8177-64874555642b/prompt-routing-state.json": {
+    "mtime": 1781510166.117732,
+    "ast_hash": "cbadc4afe387326b38fc6569dd9d5183",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca47-f232-7f52-9a95-7f0b0b76209d/prompt-routing-state.json": {
+    "mtime": 1781510175.0267808,
+    "ast_hash": "4f2895c6cd6ac3db0bfc3580dca1cbd9",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca48-02d6-7ea2-a639-4937f2ce60cc/prompt-routing-state.json": {
+    "mtime": 1781510179.3968048,
+    "ast_hash": "8197d7282ebfb6d969f23737d54f5c15",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca48-417d-7d40-be7e-532d13609a39/prompt-routing-state.json": {
+    "mtime": 1781510196.1138964,
+    "ast_hash": "c01cac41bd364e230df805b096cdcb99",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca48-4f1e-7c91-b12c-1314925d9575/prompt-routing-state.json": {
+    "mtime": 1781510198.8709116,
+    "ast_hash": "5beb60b20a13d2438a8003c5c8705206",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca48-7c93-7272-ad3a-a8f89e4c8790/prompt-routing-state.json": {
+    "mtime": 1781510210.478975,
+    "ast_hash": "04a5f54cac7a2655d4777de9aa0557c4",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019eca48-cadc-7bc3-bdef-b671e3d5ecee/prompt-routing-state.json": {
+    "mtime": 1781510231.0580878,
+    "ast_hash": "369d853b9a82185d6bb7ab11a73a4d5e",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019ecab6-c804-71c2-8993-1829920b66ee/prompt-routing-state.json": {
+    "mtime": 1781517439.2199247,
+    "ast_hash": "53dc8a1cd1723cbed6f5086af0769fe8",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019ecab6-eecc-7542-a148-461663a45c4c/prompt-routing-state.json": {
+    "mtime": 1781517450.768975,
+    "ast_hash": "184d4d29668dbf72efb9216783c2b276",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019ecab7-38f9-7680-afdc-28efcfc6a050/prompt-routing-state.json": {
+    "mtime": 1781517469.2290556,
+    "ast_hash": "a4518ec557eba51d4d8ad29ff9f62c72",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019ecab7-396b-7453-87ac-d762c77103a0/prompt-routing-state.json": {
+    "mtime": 1781517467.8250496,
+    "ast_hash": "84057bdad7910e64f7f77254a342bb88",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019ecab7-69b5-7d80-b6a6-924d200715e8/prompt-routing-state.json": {
+    "mtime": 1781517480.1611035,
+    "ast_hash": "f44ea00f24f0a9be411a458e4cecc297",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019ecab7-b71b-7dd2-a3ba-b2e5fd8fdb4d/prompt-routing-state.json": {
+    "mtime": 1781517502.3012006,
+    "ast_hash": "da59a533fd40c88fc19aa084f20304e6",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019ecab7-cccf-74e0-908d-4413cc02dd7c/prompt-routing-state.json": {
+    "mtime": 1781517506.220218,
+    "ast_hash": "5a5b77963ca1b02c7937410f799ee360",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019ecab7-e07d-7020-82ae-88138dbd2368/ralph-state.json": {
+    "mtime": 1781517510.5292368,
+    "ast_hash": "c7bc8c2d9db54e006d84066b3646acd9",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019ecab7-e07d-7020-82ae-88138dbd2368/skill-active-state.json": {
+    "mtime": 1781517510.5292368,
+    "ast_hash": "eac72aaf97e6d878eface8db51f6c1bd",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019ecab7-e8e5-71f0-88a2-70c7e6fb4db9/prompt-routing-state.json": {
+    "mtime": 1781517512.5952458,
+    "ast_hash": "a04a9aebc7660b2f868d6a3c68b0d4fc",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019ecab8-bf72-7811-af24-3baa06076cc7/prompt-routing-state.json": {
+    "mtime": 1781517567.6004887,
+    "ast_hash": "dedd4805b95cc23ea1195be2326d7217",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019ecab8-fe33-73f2-a7e8-8aace939d615/prompt-routing-state.json": {
+    "mtime": 1781517583.6095595,
+    "ast_hash": "efbc77e034891bb5ba41ae6cb8998d9f",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019ecab9-1f6b-7ac3-a857-020a4f77ae87/prompt-routing-state.json": {
+    "mtime": 1781517592.1305974,
+    "ast_hash": "26e962165a995bef1fb4117a4cd1c610",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019ecab9-2faa-7b90-b3c6-9b0f5b0aa7b9/prompt-routing-state.json": {
+    "mtime": 1781517596.4786167,
+    "ast_hash": "5d1874ef04456a64a08ec9b9894cd0b3",
+    "semantic_hash": ""
+  },
+  "src-tauri/.omx/state/sessions/019ecabc-8005-7171-966f-f0aca165e127/prompt-routing-state.json": {
+    "mtime": 1781517813.7385924,
+    "ast_hash": "3684c55ac6659f6158bbc37a4a20f37b",
+    "semantic_hash": ""
+  },
+  "src-tauri/build.rs": {
+    "mtime": 1781093488.2949326,
+    "ast_hash": "1be34a5c61c2c35365de3dab14298f0b",
+    "semantic_hash": ""
+  },
+  "src-tauri/capabilities/default.json": {
+    "mtime": 1781093488.2949512,
+    "ast_hash": "0ce078a4bceb2a57c12b7cdb458a6874",
+    "semantic_hash": ""
+  },
+  "src-tauri/gen/schemas/acl-manifests.json": {
+    "mtime": 1781093488.2950022,
+    "ast_hash": "5b611add9fdc5c47fb2eec5f8a1843d4",
+    "semantic_hash": ""
+  },
+  "src-tauri/gen/schemas/capabilities.json": {
+    "mtime": 1781093488.2951155,
+    "ast_hash": "3a61e258e215527f085f1e37ebc42a42",
+    "semantic_hash": ""
+  },
+  "src-tauri/gen/schemas/desktop-schema.json": {
+    "mtime": 1781493942.1515174,
+    "ast_hash": "2a44f6d80089543c226389bc2215f3fa",
+    "semantic_hash": ""
+  },
+  "src-tauri/gen/schemas/linux-schema.json": {
+    "mtime": 1781493942.1503713,
+    "ast_hash": "2a44f6d80089543c226389bc2215f3fa",
+    "semantic_hash": ""
+  },
+  "src-tauri/gen/schemas/windows-schema.json": {
+    "mtime": 1781093488.2952871,
+    "ast_hash": "2a44f6d80089543c226389bc2215f3fa",
+    "semantic_hash": ""
+  },
+  "src-tauri/src/bin/cli.rs": {
+    "mtime": 1781093488.2954395,
+    "ast_hash": "356d82d5df5d5bc3599a158fd7d288fb",
+    "semantic_hash": ""
+  },
+  "src-tauri/src/lib.rs": {
+    "mtime": 1781496380.1411772,
+    "ast_hash": "5bbfc2a09a23b81175df75dfc58d6a77",
+    "semantic_hash": ""
+  },
+  "src-tauri/src/main.rs": {
+    "mtime": 1781093488.2955437,
+    "ast_hash": "15eb4535c65092cdacfcb669d07c3ace",
+    "semantic_hash": ""
+  },
+  "src-tauri/src/server/config.rs": {
+    "mtime": 1781494080.0725527,
+    "ast_hash": "0c5c09b84bd84c89243dd076c0401f41",
+    "semantic_hash": ""
+  },
+  "src-tauri/src/server/error.rs": {
+    "mtime": 1781093488.2956042,
+    "ast_hash": "29b034ba97c3f3e98331342eef4552f1",
+    "semantic_hash": ""
+  },
+  "src-tauri/src/server/kdenlive.rs": {
+    "mtime": 1781519426.42406,
+    "ast_hash": "d082c510e06c9deaadbe46c58dc35f0b",
+    "semantic_hash": ""
+  },
+  "src-tauri/src/server/mod.rs": {
+    "mtime": 1781503884.626864,
+    "ast_hash": "b64c06857c3bf5ddd17a65fd580d02fd",
+    "semantic_hash": ""
+  },
+  "src-tauri/src/server/pipeline.rs": {
+    "mtime": 1781093488.2956605,
+    "ast_hash": "776f31c4348a4ead1112a01384088352",
+    "semantic_hash": ""
+  },
+  "src-tauri/src/server/premiere.rs": {
+    "mtime": 1781093488.2957718,
+    "ast_hash": "2148ea8e2e33d0c77b9ed5ee8721d994",
+    "semantic_hash": ""
+  },
+  "src-tauri/src/server/routes/mod.rs": {
+    "mtime": 1781508518.5127685,
+    "ast_hash": "929f0c37c2b099221db70a56ed175a6d",
+    "semantic_hash": ""
+  },
+  "src-tauri/tauri.conf.json": {
+    "mtime": 1781093488.2958188,
+    "ast_hash": "962f036b9f7692891e7e9f54b79df302",
+    "semantic_hash": ""
+  },
+  "src-tauri/tauri.linux.conf.json": {
+    "mtime": 1781504851.9908879,
+    "ast_hash": "ac0194618216537222597e9c6aa3136f",
+    "semantic_hash": ""
+  },
+  "src/App.svelte": {
+    "mtime": 1781093488.2958188,
+    "ast_hash": "e2b666bb7c0460cb809360496a05a321",
+    "semantic_hash": ""
+  },
+  "src/components/ClipCard.svelte": {
+    "mtime": 1781093488.2965612,
+    "ast_hash": "6d745514da3d83aacd920d201f8f83fe",
+    "semantic_hash": ""
+  },
+  "src/components/DropZone.svelte": {
+    "mtime": 1781512103.0572076,
+    "ast_hash": "d94a2abde4efb8eef091fe6cc6dce5c7",
+    "semantic_hash": ""
+  },
+  "src/components/LicenseGate.svelte": {
+    "mtime": 1781093488.2971761,
+    "ast_hash": "56116ce63f0e4ac2554fd254b643e380",
+    "semantic_hash": ""
+  },
+  "src/components/LogPanel.svelte": {
+    "mtime": 1781093488.2972097,
+    "ast_hash": "54c65afbce2fb9f4c7f5d516556ce815",
+    "semantic_hash": ""
+  },
+  "src/components/ProgressBar.svelte": {
+    "mtime": 1781093488.2972097,
+    "ast_hash": "aca885b35f59e5b0dcac1de4da36b909",
+    "semantic_hash": ""
+  },
+  "src/lib/api.ts": {
+    "mtime": 1781093488.2972097,
+    "ast_hash": "6e927e06455b8fc3e0e6b3bd4dee6f31",
+    "semantic_hash": ""
+  },
+  "src/lib/sse.ts": {
+    "mtime": 1781093488.297297,
+    "ast_hash": "7eaf4d2a231ff5ae8ff4fd0a148d11cd",
+    "semantic_hash": ""
+  },
+  "src/lib/stores.ts": {
+    "mtime": 1781093488.2973273,
+    "ast_hash": "59b10ce97c341d7744b82112c3ed06b1",
+    "semantic_hash": ""
+  },
+  "src/lib/theme.ts": {
+    "mtime": 1781093488.2973595,
+    "ast_hash": "0055cab2a84d5932d0b0d42dc598f1c9",
+    "semantic_hash": ""
+  },
+  "src/lib/types.ts": {
+    "mtime": 1781093488.297381,
+    "ast_hash": "5d5aab820b501da1bbddfb914e47f90b",
+    "semantic_hash": ""
+  },
+  "src/main.ts": {
+    "mtime": 1781093488.297381,
+    "ast_hash": "bb9486fd745f8cb7e90cd86828afb2b3",
+    "semantic_hash": ""
+  },
+  "src/tabs/About.svelte": {
+    "mtime": 1781093488.2974248,
+    "ast_hash": "69747f80c605c46f6a53537c2da870ce",
+    "semantic_hash": ""
+  },
+  "src/tabs/Extract.svelte": {
+    "mtime": 1781093488.2974687,
+    "ast_hash": "f76a53b7e9009d7495529138f2dc851d",
+    "semantic_hash": ""
+  },
+  "src/tabs/Settings.svelte": {
+    "mtime": 1781518174.546244,
+    "ast_hash": "75c71860cd4f56d7fd699781b1258c8a",
+    "semantic_hash": ""
+  },
+  "src/tabs/Slice.svelte": {
+    "mtime": 1781508668.1918595,
+    "ast_hash": "bf02c47304380e317d0639e76204d37d",
+    "semantic_hash": ""
+  },
+  "src/tabs/Transcribe.svelte": {
+    "mtime": 1781093488.2975736,
+    "ast_hash": "e7f86c6b2bffb5488f3588c7f791d911",
+    "semantic_hash": ""
+  },
+  "svelte.config.js": {
+    "mtime": 1781093488.2975736,
+    "ast_hash": "cc8d4f3e3c78af2fc14c537f4f329b5c",
+    "semantic_hash": ""
+  },
+  "tsconfig.json": {
+    "mtime": 1781093488.297701,
+    "ast_hash": "0484a4cb826bbf7669e450ae48def3a6",
+    "semantic_hash": ""
+  },
+  "vite.config.ts": {
+    "mtime": 1781093488.297701,
+    "ast_hash": "f3871f88893d71fd22c26996cd430215",
+    "semantic_hash": ""
+  },
+  ".claude/commands/build.md": {
+    "mtime": 1781093488.2856207,
+    "ast_hash": "db5a0e98e244711fc229a9d47e37722c",
+    "semantic_hash": ""
+  },
+  ".claude/commands/deploy.md": {
+    "mtime": 1781093488.2856953,
+    "ast_hash": "d0cb2241ee74829679a0b2cb28268904",
+    "semantic_hash": ""
+  },
+  ".github/workflows/release.yml": {
+    "mtime": 1781093488.2858276,
+    "ast_hash": "a68968b327419eaea16182136f8c6b1b",
+    "semantic_hash": ""
+  },
+  "BUILD.md": {
+    "mtime": 1781093488.2859328,
+    "ast_hash": "8e9bc09f3af4cb85c0ef0cd8f5c24076",
+    "semantic_hash": ""
+  },
+  "CHANGELOG.md": {
+    "mtime": 1781093488.285954,
+    "ast_hash": "335ebd03b3fec18cdd72bc085e3c2fae",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1781093488.285987,
+    "ast_hash": "791ad29724322edbcd3fb8b54c28eed1",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1781093488.2863908,
+    "ast_hash": "5d14bc63d88ef570f4e5518af48ed581",
+    "semantic_hash": ""
+  },
+  "RELEASE.md": {
+    "mtime": 1781093488.2864487,
+    "ast_hash": "78f08da5274adb4e693af98e57ab2b97",
+    "semantic_hash": ""
+  },
+  "RELEASE_README.md": {
+    "mtime": 1781093488.2864895,
+    "ast_hash": "17b3581b5ec653d10f97fcb472b09227",
+    "semantic_hash": ""
+  },
+  "index.html": {
+    "mtime": 1781093488.2935612,
+    "ast_hash": "15fa0335ec6a6f8bd6befac290e40a37",
+    "semantic_hash": ""
+  },
+  "pnpm-workspace.yaml": {
+    "mtime": 1781493851.8932364,
+    "ast_hash": "1cad8b996dbf6c085f5bd6806abff863",
+    "semantic_hash": ""
+  },
+  "assets/about_profile.png": {
+    "mtime": 1781093488.2875614,
+    "ast_hash": "78fa5d4b063b1630a2a82f8a87ad011b",
+    "semantic_hash": ""
+  },
+  "src-tauri/icons/icon.png": {
+    "mtime": 1781494214.684816,
+    "ast_hash": "15e33d3f5d60cecb7db4508403d0439c",
+    "semantic_hash": ""
+  },
+  "src/assets/about_profile.png": {
+    "mtime": 1781093488.2965612,
+    "ast_hash": "78fa5d4b063b1630a2a82f8a87ad011b",
+    "semantic_hash": ""
+  }
 }
